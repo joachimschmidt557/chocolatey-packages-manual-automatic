@@ -1,7 +1,7 @@
 ﻿
 $ErrorActionPreference = 'Stop';
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url        = 'https://github.com/Windscribe/Desktop-App/releases/download/v2.26.4/Windscribe_2.26.4_guinea_pig_amd64.exe'
+$url        = 'https://github.com/Windscribe/Desktop-App/releases/download/v2.26.5/Windscribe_2.26.5_guinea_pig_amd64.exe'
 
 Confirm-Win10
 
@@ -13,7 +13,7 @@ $packageArgs = @{
 
   softwareName    = 'windscribe*'
 
-  checksum64      = '26372da718f27059f3711f88dd501f174793ceb7dd6a0155c8cfb5cfd8e56581'
+  checksum64      = '300f2872a327ed56b7ca49f0db587fed3f704118510ba3840b4137e33df8f5fa'
   checksumType64  = 'sha256'
 
   silentArgs      = '-silent'

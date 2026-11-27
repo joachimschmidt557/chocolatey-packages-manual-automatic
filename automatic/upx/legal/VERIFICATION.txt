@@ -7,8 +7,8 @@ Package can be verified like this:
 
 1. Go to
 
-   32-bit: https://github.com/upx/upx/releases/download/v5.3.0/upx-5.3.0-win32.zip
-   64-bit: https://github.com/upx/upx/releases/download/v5.3.0/upx-5.3.0-win64.zip
+   32-bit: https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win32.zip
+   64-bit: https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win64.zip
 
    to download the zip file.
 
@@ -16,8 +16,8 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 36A740F077637D66DA90A133A2A166E90DD692BE5D08B2350FEC97ED23809D53
-   checksum64: D127996C76615E431BE810E9C8D2910DBE3DD400600C5C0C50276FC5A17A9705
+   checksum32: 2241AD04F82F801BA47AA58C3FE8A01E9EA3235389B1950122BF2C0E2585787F
+   checksum64: 9FF51D1646153B33E8C595B02A4F042FE76BE6E7F0ABCB752918373AC1F9AF04
 
 File 'LICENSE.txt' obtained from:
    https://github.com/upx/upx/blob/master/COPYING
