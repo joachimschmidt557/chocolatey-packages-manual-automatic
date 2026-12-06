@@ -7,8 +7,8 @@ Package can be verified like this:
 
 1. Go to
 
-   32-bit: https://github.com/qpdf/qpdf/releases/download/v12.4.2/qpdf-12.4.2-mingw32.zip
-   64-bit: https://github.com/qpdf/qpdf/releases/download/v12.4.2/qpdf-12.4.2-mingw64.zip
+   32-bit: https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-mingw32.zip
+   64-bit: https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-mingw64.zip
 
    to download the zip file.
 
@@ -16,8 +16,8 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 6AF53218EEC293DEBB21E8036A95DFDA0D690EEF09F2F9023A22DB0E3AD061FA
-   checksum64: 773D2FA0C7D161E2271430734338E560A07B25D0EDF11CEEE8E53DE435012766
+   checksum32: 8B3C799FC7777C3D229513BBF0FA0B5A8D7B01FA3562E2CF31F37BDC0E6F0861
+   checksum64: A57BCFB65B55586401A53A70A723C5AB831CBFCD88333ED230E401BA10B885FB
 
 File 'LICENSE.txt' obtained from:
    https://github.com/qpdf/qpdf/blob/master/LICENSE.txt

@@ -1,10 +1,10 @@
 ﻿
 $ErrorActionPreference = 'Stop';
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url32 = 'https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_win32.zip'
-$url64 = 'https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_mono_win64.zip'
-$checksum32   = 'd390f590c758931bfaae4b9fa55c666085da848cf235ccf7fae0cb660ecfccf7'
-$checksum64   = 'e642faafc1d8ca2e0750ae44dd67752adee2a71bc1b773dfea0222ec3ba7e18e'
+$url32 = 'https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_mono_win32.zip'
+$url64 = 'https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_mono_win64.zip'
+$checksum32   = 'fa004bca0d3653729a02bf1664f5d677b9e1b09640e381ce916fd4e8dace2731'
+$checksum64   = '43b58a0fc639486b3d46c9cc4bda0c638abc37fc0ab72203ebef9e78040af66d'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
