@@ -7,8 +7,8 @@ Package can be verified like this:
 
 1. Go to
 
-   32-bit: https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_win32.exe.zip
-   64-bit: https://github.com/godotengine/godot-builds/releases/download/4.8-rc1/Godot_v4.8-rc1_win64.exe.zip
+   32-bit: https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_win32.exe.zip
+   64-bit: https://github.com/godotengine/godot-builds/releases/download/4.8-rc2/Godot_v4.8-rc2_win64.exe.zip
 
    to download the zip file.
 
@@ -16,8 +16,8 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: 56DB5814279652DE957628033D2D6409C6A03806AA9D2855FEFCA2E3F146F10F
-   checksum64: AE312371660C96C517AA0AF6A20BAB368A213FA130EC02B45B4C7B160F11C71F
+   checksum32: E0049D869755320AD9729C691803A091BD91F23A3EED3049D8687C2222558743
+   checksum64: 65D350D71F0FA931FBD3A708D2E18DBC59055C52FFF1D676D97565E0EE7EA834
 
 File 'LICENSE.txt' obtained from:
    https://github.com/godotengine/godot/blob/master/LICENSE.txt
